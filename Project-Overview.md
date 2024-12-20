@@ -14,7 +14,7 @@ Contact [Aaron Dingler](mailto:adingler@nd.edu), the Assistant Director of Gradu
 3. Come up with a list of **one to two** faculty members you would like to contact,
 4. Email the faculty expressing your desire to meet to talk about the project,
 5. Meet with faculty member to discuss the possibility of a collaboration.  Make sure to express your interest, explain your background/skills, and ask questions.
-    * if you agree on a project, make sure to follow the registration steps; 
+    * if you agree on a project, make sure to follow the [registration steps](#how-to-register); 
     * if not, ask the faculty member for advice on other faculty working in their area whom you can contact, and/or start over at Step 1.
 
 ### How to Register
